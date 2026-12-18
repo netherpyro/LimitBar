@@ -4,6 +4,8 @@ LimitBar is a native macOS menu bar app for tracking Codex and Claude subscripti
 usage. It shows the current limits, reset times, local history, pacing, and
 burn-down forecasts without making model calls.
 
+![LimitBar showing Codex and Claude usage, pacing, and burn-down forecasts](assets/limitbar-overview.png)
+
 ## Features
 
 - Two always-visible menu bar meters:
